@@ -11,7 +11,7 @@ dependencies = [
     "azure-identity==1.25.1",
     "pydantic==2.11.1",
     "pydantic-settings==2.11.0",
-    "python-multipart==0.0.20",
+    "python-multipart==0.0.22",
     "opentelemetry-sdk==1.38.0",
     "opentelemetry-exporter-otlp-proto-http==1.38.0",
     "httpx==0.28.1",
